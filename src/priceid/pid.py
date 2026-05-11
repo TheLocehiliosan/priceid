@@ -18,8 +18,9 @@ SCROLLS = """
 """
 
 POTIONS = """
+! 20    \\[heal]
 ! 50    \\[booze/fruit/s.inv/sick]
-! 100   \\[conf/xheal/hall/heal/r.able/sleep]
+! 100   \\[conf/xheal/hall/r.able/sleep]
 ! 150   \\[blind/g.energy/inv/mdet/odet]
 ! 150/2 \\[blind/g.energy/inv/mdet/odet/enlight/fheal/lev/poly/speed]
 ! 200   \\[enlight/fheal/lev/poly/speed]
